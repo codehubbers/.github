@@ -1,6 +1,6 @@
-# 📜 CodeHub Code of Conduct
+# 📜 codehubbers Code of Conduct
 
-Welcome to **CodeHub**! We're committed to maintaining a **welcoming, safe, and respectful environment** for everyone—regardless of experience level, background, gender identity, sexual orientation, ethnicity, nationality, or ability.
+Welcome to **codehubbers**! We're committed to maintaining a **welcoming, safe, and respectful environment** for everyone - regardless of experience level, background, gender identity, sexual orientation, ethnicity, nationality, or ability.
 
 This Code of Conduct outlines our expectations for behavior and guides how we handle unacceptable conduct.
 
@@ -56,4 +56,4 @@ This Code of Conduct is adapted from the [Contributor Covenant](https://www.cont
 
 ---
 
-Thank you for helping make **CodeHub** a respectful and inclusive space for all. 🌍💙
+Thank you for helping make **codehubbers** a respectful and inclusive space for all. 🌍💙
