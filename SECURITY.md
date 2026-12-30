@@ -5,7 +5,7 @@
 **Please do not open a public issue, pull request, or public Discord message about a security vulnerability.**
 
 1. If the repository has GitHub Private Vulnerability Reporting enabled, report it privately via the repository's **Security** tab -> **Report a vulnerability**.
-2. If Private Vulnerability Reporting is not enabled on that repository yet, contact a maintainer privately via direct message on [Discord](https://discord.gg/NW2YZACf4k).
+2. If Private Vulnerability Reporting is not enabled on that repository yet, contact `@dailker` (org owner) or a repository maintainer privately via direct message on [Discord](https://discord.gg/NW2YZACf4k).
 
 ## What to Include
 

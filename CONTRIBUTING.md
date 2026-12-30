@@ -12,7 +12,7 @@ Found a security issue? Please do not open a public issue; see [SECURITY.md](SEC
 
 ## 2. Branch & Make Your Change
 
-1. Fork the repository and create a branch from `main` (for example, `fix/login-validation` or `feat/add-framing`).
+1. Fork the repository (or push a branch directly if you have write access) and create a branch from `main` (for example, `fix/login-validation` or `feat/add-framing`).
 2. Follow the repository's local conventions, formatting, and linter rules.
 3. Add or update unit/integration tests for the behavior you change.
 4. Keep pull requests focused on one clear problem.
