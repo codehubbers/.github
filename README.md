@@ -1,12 +1,12 @@
-# 🌐 CodeHub
+# 🌐 codehubbers
 
-Welcome to **CodeHub** — a global developer community and open-source hub for collaborative coding, learning, and building impactful projects together.
+Welcome to **codehubbers** - a global developer community and open-source hub for collaborative coding, learning, and building impactful projects together.
 
 ---
 
 ## 🚀 About Us
 
-**CodeHub** is a community-driven organization that aims to:
+**codehubbers** is a community-driven organization that aims to:
 - 💡 Foster collaboration through open-source projects.
 - 📚 Share knowledge, best practices, and learning resources.
 - 🛠️ Build tools, libraries, and software that make a difference.
@@ -44,15 +44,17 @@ Want to contribute?
 
 ## 📣 Join the Community
 
-- 💬 Chat with us on [Discord](https://discord.gg/TYb6nX2aqJ)
+- 💬 Chat with us on [Discord](https://discord.gg/NW2YZACf4k)
 
 ---
 
-## 🧾 Code of Conduct
+## 🧾 Community Health & Guidelines
 
-We believe in creating a welcoming, inclusive environment. Please read our [Code of Conduct](CODE_OF_CONDUCT.md) before contributing.
+- 📖 Read our [Contributing Guide](CONTRIBUTING.md) before opening a PR.
+- 🔐 Report vulnerabilities privately per [SECURITY.md](SECURITY.md).
+- 🤝 Please follow our [Code of Conduct](CODE_OF_CONDUCT.md).
 ---
 
-> “Alone, we can do so little; together, we can do so much.” — Helen Keller
+> "Alone, we can do so little; together, we can do so much." - Helen Keller
 
 ---
